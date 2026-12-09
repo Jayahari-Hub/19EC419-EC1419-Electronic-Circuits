@@ -1,31 +1,7 @@
-<img width="628" height="492" alt="image" src="https://github.com/user-attachments/assets/d16307ed-a427-4d58-9083-70bb0062ebc2" />
-<img width="473" height="432" alt="image" src="https://github.com/user-attachments/assets/f530bbd1-509c-42cb-a8a3-c9f9f2acb440" />
-<img width="540" height="723" alt="image" src="https://github.com/user-attachments/assets/e03fef82-1ee4-48af-b84b-ae828f1f2ce8" />
-<img width="428" height="166" alt="image" src="https://github.com/user-attachments/assets/0ac47d81-7c2f-48f1-9482-4e793bff2821" />
-<img width="506" height="671" alt="image" src="https://github.com/user-attachments/assets/4c3ad606-358d-4f6b-9f91-966c7d10dfd3" />
-<img width="411" height="268" alt="image" src="https://github.com/user-attachments/assets/cc10ddc8-d13d-46ab-aefe-e669159ce870" />
-<img width="540" height="452" alt="image" src="https://github.com/user-attachments/assets/187d546a-1610-41f3-be80-9257edb8c72e" />
+<img width="943" height="1650" alt="Wien Bridge Oscillator_page-0001" src="https://github.com/user-attachments/assets/f61ec6d4-d538-4537-af90-1c9796b58ebf" />
+<img width="1073" height="1650" alt="Wien Bridge Oscillator_page-0002" src="https://github.com/user-attachments/assets/7135ad6b-79ba-48cf-94af-81014f949997" />
+<img width="944" height="1650" alt="Wien Bridge Oscillator_page-0003" src="https://github.com/user-attachments/assets/428996d3-2957-42d1-90eb-3086b4ae2ec4" />
+<img width="933" height="1650" alt="Wien Bridge Oscillator_page-0004" src="https://github.com/user-attachments/assets/89c38215-0286-41de-b5df-3ca2e05cf272" />
+<img width="904" height="1650" alt="Wien Bridge Oscillator_page-0005" src="https://github.com/user-attachments/assets/dbd5d0a5-f011-40b6-bf26-a572039b4593" />
+<img width="861" height="1650" alt="Wien Bridge Oscillator_page-0006" src="https://github.com/user-attachments/assets/a4726dd4-545e-41ab-94d5-800a792ae907" />
 
-
-
-
-
-
-
-
-<img width="677" height="352" alt="image" src="https://github.com/user-attachments/assets/1fec952e-1ede-4ce1-bb85-54d3dd5c302d" />
-<img width="713" height="643" alt="image" src="https://github.com/user-attachments/assets/c03a81c1-cdcb-439d-9abe-8af27b62247c" />
-<img width="543" height="467" alt="image" src="https://github.com/user-attachments/assets/f5df131e-fe94-4eab-b565-e7d48eb05fad" />
-<img width="707" height="473" alt="image" src="https://github.com/user-attachments/assets/cd04ef29-8f94-4be4-900f-29fd43d1932d" />
-
-
-## LT spice circuit diagram
-
-
-## LT spice output graph
-
-## Tabulation
-
-## calculation
-
-## result
