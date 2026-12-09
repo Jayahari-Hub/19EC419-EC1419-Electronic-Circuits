@@ -1,12 +1,4 @@
-<img width="605" height="726" alt="image" src="https://github.com/user-attachments/assets/af5038fb-cfb3-40ad-a4af-ec6a4d8cc8ec" />
-<img width="592" height="241" alt="image" src="https://github.com/user-attachments/assets/9aeab8d5-d13c-43bd-b2ce-e8fe4da72fa5" />
-
-<img width="677" height="726" alt="image" src="https://github.com/user-attachments/assets/57a6b9d3-4860-4b8f-9bb2-02d9e68e3642" />
-<img width="612" height="143" alt="image" src="https://github.com/user-attachments/assets/aaee80f4-8cd4-4efc-9854-71763bcd4bfc" />
-
-
-## LT spice circuit diagram
-
-## output graph
-
-## result
+<img width="940" height="1650" alt="RPS_page-0001" src="https://github.com/user-attachments/assets/2f3976af-82f6-41bb-8615-957d02c71ae3" />
+<img width="936" height="1650" alt="RPS_page-0002" src="https://github.com/user-attachments/assets/73eee256-703f-4d83-8307-ebdeb0c47cc1" />
+<img width="935" height="1650" alt="RPS_page-0003" src="https://github.com/user-attachments/assets/3ea20119-8127-43c1-adfc-67f075160baa" />
+<img width="963" height="1650" alt="RPS_page-0004" src="https://github.com/user-attachments/assets/c40197d0-dfbe-4169-ad58-aaf089333024" />
