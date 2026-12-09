@@ -1,15 +1,4 @@
-<img width="636" height="637" alt="image" src="https://github.com/user-attachments/assets/d1240a46-bd2b-4b90-9d76-505aca85c1f5" />
-<img width="607" height="320" alt="image" src="https://github.com/user-attachments/assets/288bad17-16d9-41b4-8deb-195bf521d8f1" />
-<img width="531" height="708" alt="image" src="https://github.com/user-attachments/assets/0fa8335e-15e2-47c4-ba90-7b5b9625869d" />
-<img width="658" height="280" alt="image" src="https://github.com/user-attachments/assets/da975464-a0d1-42f0-9325-8336d6867fb9" />
-<img width="635" height="372" alt="image" src="https://github.com/user-attachments/assets/4ac65efc-b9d6-43d8-99a1-c0c259ed5154" />
-<img width="670" height="536" alt="image" src="https://github.com/user-attachments/assets/db2bbade-c753-4049-b38e-a0abcbad2cab" />
-<img width="648" height="715" alt="image" src="https://github.com/user-attachments/assets/86718251-f8fe-4fbc-9438-c80b762a64a6" />
-<img width="605" height="150" alt="image" src="https://github.com/user-attachments/assets/e78b71c6-a340-4403-b5b3-32229f251f05" />
-
-
-## ADS circuit diagram
-
-## output waveforms
-
-## result
+<img width="926" height="1650" alt="Low Noise Amplifier PCB_page-0001" src="https://github.com/user-attachments/assets/0d2d9daf-cb27-4c00-b60e-4485550d5f0e" />
+<img width="943" height="1650" alt="Low Noise Amplifier PCB_page-0002" src="https://github.com/user-attachments/assets/1753d755-e6e4-4c6c-883c-251d47f8ac82" />
+<img width="943" height="1650" alt="Low Noise Amplifier PCB_page-0003" src="https://github.com/user-attachments/assets/7ee7de1b-bf37-422e-8a66-c979ae8600a2" />
+<img width="900" height="1650" alt="Low Noise Amplifier PCB_page-0004" src="https://github.com/user-attachments/assets/b6641a3f-fa49-47c2-9ca9-d1a2a4dcf630" />
