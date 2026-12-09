@@ -1,13 +1,6 @@
-<img width="608" height="627" alt="image" src="https://github.com/user-attachments/assets/a9dc7949-2bff-4557-a65f-4a446d71004c" />
-<img width="653" height="292" alt="image" src="https://github.com/user-attachments/assets/839fc48e-ddde-4d66-ad66-1772faa696d0" />
-<img width="621" height="460" alt="image" src="https://github.com/user-attachments/assets/ff1f6ae0-c606-4a25-a5a8-f919cc103012" />
-<img width="591" height="527" alt="image" src="https://github.com/user-attachments/assets/02b7b407-30fb-4dfe-b22c-5b3f0e88adef" />
-<img width="683" height="726" alt="image" src="https://github.com/user-attachments/assets/aecf0fc7-2ee6-4bef-adcd-432ff0f405b1" />
-<img width="635" height="122" alt="image" src="https://github.com/user-attachments/assets/f0c22cf2-9ee5-459a-91cb-8538411b8ffc" />
 
+<img width="936" height="1650" alt="Led Flasher PCB_page-0001" src="https://github.com/user-attachments/assets/1bc82ad3-fea5-4c7b-85fe-9a2f1dce4f40" />
 
-## Kicad circuit diagram
+<img width="963" height="1650" alt="Led Flasher PCB_page-0002" src="https://github.com/user-attachments/assets/28864c7b-943b-4839-b2d1-1b864970d317" />
 
-## PCB 3D view
-
-## result
+<img width="926" height="1650" alt="Led Flasher PCB_page-0003" src="https://github.com/user-attachments/assets/3e9ca224-b200-4cef-a566-859096149da7" />
